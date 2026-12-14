@@ -3,7 +3,7 @@
 
 package:
   name: r-ggbeeswarm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5834381e53e38343e5720cf02a2b5be330ab440c1ac6d06e5dd62e59487c7060
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
